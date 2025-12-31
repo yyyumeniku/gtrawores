@@ -1,0 +1,8 @@
+# Creative Tab
+itemGroup.gtrawores=GT Raw Ores
+
+# Items
+item.gtrawores.raw_ore.name=Raw %s
+
+# Blocks
+tile.gtrawores.raw_ore_block.name=Block of Raw %s

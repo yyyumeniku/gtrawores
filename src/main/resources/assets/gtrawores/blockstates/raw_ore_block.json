@@ -1,0 +1,5 @@
+{
+    "variants": {
+        "normal": { "model": "gtrawores:raw_ore_block" }
+    }
+}
